@@ -1,0 +1,30 @@
+{
+  "name": "geometry-calculator",
+  "displayName": "Геометрический калькулятор",
+  "description": "Площадь и периметр фигур в палитре команд Visual Studio Code.",
+  "version": "1.0.0",
+  "publisher": "alex-khanzhin",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "geometryCalculator.calculate",
+        "title": "Геометрия: вычислить площадь или периметр"
+      }
+    ]
+  },
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
